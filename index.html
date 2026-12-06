@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Samri Calculator</title>
+</head>
+<body>
+
+    <h2>Samri Calculator - november3rdyrsw</h2>
+
+    <input type="number" id="num1" placeholder="First number">
+    <input type="number" id="num2" placeholder="Second number">
+
+    <br><br>
+
+    <!-- Addition button -->
+    <button onclick="add()">Add (+)</button>
+
+    <!-- Subtraction button -->
+    <button onclick="subtract()">Subtract (-)</button>
+
+    <h3>Result: <span id="res">0</span></h3>
+
+    <script>
+
+        function add() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            document.getElementById("res").innerText = a + b;
+        }
+
+        function subtract() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            document.getElementById("res").innerText = a - b;
+        }
+
+    </script>
+
+</body>
+</html>
